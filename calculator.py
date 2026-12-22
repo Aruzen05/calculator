@@ -13,7 +13,7 @@ print("1. Addition")
 print("2. Subtraction")
 
 choice = input("Enter your choice: ")
-
+# for input numbers from the user
 num1 = float(input("Enter first number: "))
 num2 = float(input("Enter second number: "))
 
