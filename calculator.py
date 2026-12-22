@@ -7,7 +7,7 @@ def add(a, b):
 def subtract(a, b):
     return a - b
 
-
+# Display messages
 print("Welcome to Simple Calculator")
 print("1. Addition")
 print("2. Subtraction")
